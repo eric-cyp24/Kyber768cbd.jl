@@ -52,7 +52,7 @@ function Cross_Device_Attack(Templateidx::Symbol, Targetidx::Symbol, postfix::Ab
     end
     println("Done!")
 
-    # Trace normaliztion
+    # Trace normalization
     if TracesNormalization
         print("normalizing target traces...    ")
         # use memmap when free RAM is low
@@ -79,7 +79,7 @@ function Cross_Device_Attack(Templateidx::Symbol, Targetidx::Symbol, postfix::Ab
     h5resultpath = TracesNormalization ? (EMadjust ? "Traces_Normalized_Templates_Adj_EM/" : "Traces_Normalized/") :
                                          (EMadjust ? "Traces_Unmodified_Templates_Adj_EM/" : "Traces_Templates_Unmodified/")
     println("writing result to file: ",outfile)
-    ## "w":create & overwite, "cw": create or modify
+    ## "w":create & overwrite, "cw": create or modify
     h5open(outfile, resulth5overwrite ? "w" : "cw") do h5
         haskey(h5, h5resultpath) && delete_object(h5, h5resultpath)
     end
@@ -102,7 +102,7 @@ function Cross_Device_Attack(Templateidx::Symbol, Targetidx::Symbol, postfix::Ab
 
     println("Done!")
 
-    # test Template -> write s_guess, Successrate, total/single-trace
+    # test Template -> write s_guess, Success Rate, total/single-trace
     begin println("Single-Trace Attack...          ")
     attacksecs = @elapsed begin
         S_guess = singletraceattacks(Traces; tBuf, S_true, showprogress=true)

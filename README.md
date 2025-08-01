@@ -5,13 +5,14 @@
 This repository contains the [Julia](https://julialang.org/) code
 needed for reproducing the experiments described in our paper
 
->Eric Chun-Yu Peng, Markus G. Kuhn: Adaptive Template Attacks on the
-Kyber Binomial Sampler. [IACR Transactions on Cryptographic Hardware
-and Embedded Systems](https://tches.iacr.org/), Vol. 2025, No. 3.
+>Eric Chun-Yu Peng, Markus G. Kuhn: [Adaptive Template Attacks on the
+Kyber Binomial Sampler](https://doi.org/10.46586/tches.v2025.i3.470-492).
+[IACR Transactions on Cryptographic Hardware and Embedded
+Systems](https://tches.iacr.org/), Vol. 2025, No. 3.
 
 ## Requirements
 
-This code was mainly developed and tested on x86-ix64 (64-bit)
+This code was mainly developed and tested on x86-64 (64-bit)
 computers running Ubuntu Linux 20.04 or 24.04 with 48 GB RAM. We hope
 it will run on any platform that is [supported by
 Julia](https://julialang.org/downloads/#supported_platforms) and has
@@ -24,7 +25,7 @@ To run this code, you will need [Julia](https://julialang.org/)
 (version 1.11 or newer).
 
 For Linux or macOS, best [install
-Julia](https://julialang.org/downloads/) via the
+Julia](https://julialang.org/install/) via the
 [juliaup](https://github.com/JuliaLang/juliaup/blob/main/README.md)
 installation manager using the following shell command line:
 
@@ -64,7 +65,7 @@ subfolder `Traces/`), unless you specify another folder using the
 environment variable `DATA_DIR`. This folder will later also be used
 for temporary data.
 
-Chose one of the following options, depending on how much disk space
+Choose one of the following options, depending on how much disk space
 you have:
 
 <ul>

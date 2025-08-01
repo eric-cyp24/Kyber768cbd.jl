@@ -16,7 +16,7 @@ function parse_commandline()
     @add_arg_table! s begin
         "--quiet", "-q"
             action = :store_true
-            help   = "supress printing of the file structure"
+            help   = "suppress printing of the file structure"
         "--profiling", "-p"
             action = :store_true
             help   = "download data for profiling (DK2 device)"
@@ -52,7 +52,7 @@ end
 """
     walkh5(path; depth=0, h5::HDF5.File, urlbase::T, dirbase::T, quiet=false) where T<:AbstractString
 
-Triverse the h5 file, download from `utlbase` to `dirbase` if the file doesn't exist
+Traverse the h5 file, download from `urlbase` to `dirbase` if the file doesn't exist
 """
 function walkh5(path; depth=0, h5::HDF5.File, urlbase::T, dirbase::T, quiet=false) where T<:AbstractString
     if h5[path] isa HDF5.Group

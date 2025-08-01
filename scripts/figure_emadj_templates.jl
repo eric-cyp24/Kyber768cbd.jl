@@ -54,7 +54,7 @@ function setIVandNICVTH(variable)
                 return (:XY, 0.001)
             end
         else
-            error("Unrecognize intermediate value: ",_iv,"; options: {X, XY, Buf}")
+            error("Unrecognized intermediate value: ",_iv,"; options: {X, XY, Buf}")
         end
     end
 end

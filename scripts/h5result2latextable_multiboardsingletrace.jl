@@ -97,7 +97,7 @@ function latextableheader1(header::AbstractVector; mrow=3, diagbox=("Profiling",
     return txtline * endline
 end
 
-# headers = [(8,"TemplateAttack"),(8,"Tempalte Attack+EM Alg")]
+# headers = [(8,"TemplateAttack"),(8,"Template Attack+EM Alg")]
 function latextableheader2(headers::AbstractVector; nrow=2, endline="\\hlineB{2}\n")
     lines = ""
     for j in 1:nrow
@@ -148,7 +148,7 @@ end
 function result2textable(outfile::AbstractString, postfix=postfix; caption=caption, IVs=IVs)
 
     # load data
-    print("loading results...        \r") # somehow print("... \r") cause Segmentation fault when exiting...???
+    print("loading results...        \r")
     resulttables = Dict()
     for adjtype in [(0,0,0),(0,0,1),(1,0,0),(1,0,1),(0,1,0),(0,1,1)]
         (TraceNormalize, PooledDevices, EMAlg) = adjtype

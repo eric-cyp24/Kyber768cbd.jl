@@ -19,7 +19,7 @@ function parse_commandline()
             help   = "delete file and ignore checksum"
         "--quiet", "-q"
             action = :store_true
-            help   = "supress printing of the file structure"
+            help   = "suppress printing of the file structure"
         "--profiling", "-p"
             action = :store_true
             help   = "delete data for profiling (DK2 device)"
@@ -55,7 +55,7 @@ end
 """
     walkh5(path; depth=0, h5::HDF5.File, dirbase::T, force=false, quiet=false) where T<:AbstractString
 
-Triverse `dirbase` according to the `h5` file, delete the listed files if it exists.
+Traverse `dirbase` according to the `h5` file, delete the listed files if they exist.
 This function also deletes empty dirs.
 """
 function walkh5(path; depth=0, h5::HDF5.File, dirbase::T, force=false, quiet=false) where T<:AbstractString
